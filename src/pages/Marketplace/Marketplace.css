@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+.marketplace-container {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  min-height: 100vh;
+  padding: 60px 80px;
+  color: #1f2937;
+
+}
+
+.marketplace-title {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+  color: #fbf4f4;
+  margin-bottom: 40px;
+}
+
+/* Grid layout */
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  padding-bottom: 100px;
+}
+
+/* Card */
+.slot-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  border-left: 5px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.slot-card:hover {
+  transform: translateY(-3px);
+  border-left: 5px solid #6366f1;
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.15);
+}
+
+.slot-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 6px;
+}
+
+.slot-card .owner {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.slot-card .time {
+  font-size: 14px;
+  color: #4b5563;
+  margin: 10px 0 16px;
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, #6366f1, #4338ca);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #4f46e5, #312e81);
+}
+
+.btn-secondary {
+  background: #f3f4f6;
+  color: #374151;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: #e5e7eb;
+}
+
+.btn-primary.small {
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(31, 41, 55, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 20;
+}
+
+.modal-content {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 30px;
+  width: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.modal-content h3 {
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+.modal-slot-name {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #4f46e5;
+}
+
+/* Offer cards */
+.offer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.offer-card {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.offer-card h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.no-slots,
+.no-swappables {
+  text-align: center;
+  color: #9ca3af;
+  font-style: italic;
+  grid-column: 1 / -1;
+}
+
+/* Smooth fade for modal */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Mobile View (max-width: 768px) */
+@media (max-width: 768px) {
+  .marketplace-container {
+    padding: 30px 20px;
+  }
+
+  .marketplace-title {
+    font-size: 22px;
+    margin-bottom: 25px;
+  }
+
+  .slot-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-bottom: 60px;
+  }
+
+  .slot-card {
+    padding: 18px;
+    border-radius: 12px;
+  }
+
+  .slot-card h3 {
+    font-size: 16px;
+  }
+
+  .slot-card .owner,
+  .slot-card .time {
+    font-size: 13px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px 0;
+    border-radius: 8px;
+  }
+
+  .modal-content {
+    width: 90%;
+    padding: 20px;
+    max-height: 75vh;
+  }
+
+  .modal-content h3 {
+    font-size: 18px;
+  }
+
+  .modal-slot-name {
+    font-size: 15px;
+  }
+
+  .offer-card h4 {
+    font-size: 15px;
+  }
+
+  .offer-list {
+    gap: 10px;
+  }
+}

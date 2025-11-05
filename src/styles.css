@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; }
+.topnav { background:#004A4F; padding:10px; display:flex; gap:10px; }
+.topnav a { color:white; text-decoration:none; }
+.card{ border:1px solid #ddd; padding:12px; margin-bottom:10px; border-radius:6px; }
+.btn{ padding:8px 12px; border:none; border-radius:6px; cursor:pointer; }
+.btn-gray{ background:#AFAFAF; color:white; }
+.modal{ position:fixed; left:0; top:0; right:0; bottom:0; display:flex; align-items:center; justify-content:center; background:rgba(0,0,0,0.3); }
+

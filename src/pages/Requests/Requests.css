@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+.requests-container {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: #fff;
+  min-height: 100vh;
+  padding: 60px 80px;
+}
+
+.requests-title {
+  font-size: 30px;
+  font-weight: 600;
+  text-align: center;
+  color: #fbf4f4;
+  margin-bottom: 40px;
+}
+
+.requests-section {
+  margin-bottom: 50px;
+}
+
+.section-title {
+  font-size: 22px;
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.request-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  margin-bottom: 20px;
+}
+
+.request-info {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.status-badge.pending {
+  background: #fff6d6;
+  color: #b38b00;
+}
+
+.status-badge.accepted {
+  background: #d6ffe6;
+  color: #008a3e;
+}
+
+.status-badge.rejected {
+  background: #ffd6d6;
+  color: #c70000;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+
+.btn-accept {
+  background: linear-gradient(135deg, #00b894, #00cec9);
+  color: white;
+}
+
+.btn-reject {
+  background: linear-gradient(135deg, #ff7675, #d63031);
+  color: white;
+}
+
+.no-requests {
+  color: #fbf4f4;
+  font-style: italic;
+  text-align: center;
+  margin-top: 10px;
+}

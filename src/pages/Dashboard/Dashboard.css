@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+html, body {
+  height: auto;
+  min-height: 100%;
+  overflow-y: auto !important;
+  background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+}
+
+.dashboard-container {
+  font-family: 'Poppins', sans-serif;
+  padding: 60px 80px;
+  min-height: 100vh;
+  color: #2c3e50;
+}
+
+/* -------- Title -------- */
+.dashboard-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #fbf4f4;
+  margin-bottom: 35px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* -------- Event Form -------- */
+.event-form {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  padding: 30px 28px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 500px;
+  margin: 0 auto;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.event-form label {
+  font-weight: 500;
+  color: #374151;
+  margin-top: 4px;
+}
+
+.event-form input {
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 95%;
+}
+
+.event-form input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+  outline: none;
+}
+
+.btn-primary {
+    background-color: #0015ff;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+  }
+  
+  /* .btn-primary:hover {
+    background-color: #0056b3;
+  } */
+
+/* -------- Event List -------- */
+.events-list {
+  margin-top: 60px;
+  display: grid;
+  gap: 22px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  padding-bottom: 100px;
+}
+
+/* -------- Event Card -------- */
+.event-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.2s ease;
+  border-left: 5px solid transparent;
+}
+
+.event-card:hover {
+  transform: translateY(-3px);
+  border-left: 5px solid #6366f1;
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.15);
+}
+
+/* Header inside each card */
+.event-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.event-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status.busy {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.status.swappable {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+/* Event Time */
+.event-time {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 12px;
+  line-height: 1.4;
+}
+
+/* Action Buttons */
+.event-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Secondary button (for Edit) */
+.btn-secondary {
+    background-color: #f1f1f1;
+    color: #333;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .btn-secondary:hover {
+    background-color: #e2e2e2;
+  }
+
+/* Delete button */
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .btn-delete:hover {
+    background-color: #b02a37;
+  }
+
+/* -------- No Events -------- */
+.no-events {
+  text-align: center;
+  color: #9ca3af;
+  font-style: italic;
+  font-size: 15px;
+  grid-column: 1 / -1;
+  margin-top: 20px;
+}
+
+
+/* ---------- MOBILE VIEW ---------- */
+@media (max-width: 600px) {
+  .dashboard-container {
+    padding: 30px 20px;
+  }
+
+  .dashboard-title {
+    font-size: 24px;
+    margin-bottom: 25px;
+  }
+
+  .event-form {
+    width: 80%;
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .event-form input {
+    font-size: 14px;
+    padding: 10px 12px;
+    width: 90%;
+  }
+
+  .btn-primary {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .events-list {
+    margin-top: 40px;
+    gap: 16px;
+    grid-template-columns: 1fr; /* single column */
+  }
+
+  .event-card {
+    padding: 20px;
+  }
+
+  .event-header h3 {
+    font-size: 16px;
+  }
+
+  .event-time {
+    font-size: 13px;
+  }
+
+  .event-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .btn-secondary, .btn-delete {
+    width: 100%;
+    text-align: center;
+  }
+}
